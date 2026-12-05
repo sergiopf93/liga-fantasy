@@ -169,7 +169,7 @@ Cierra con una tabla de las 5 mejoras más importantes ordenadas por impacto esp
 ---
 ## DATOS JSON COMPLETOS:
 {
-  "generated_at": "2026-12-05T00:41:31.117491",
+  "generated_at": "2026-12-05T23:52:10.940794",
   "month": "2026-12",
   "period_days": 87,
   "summary": {
